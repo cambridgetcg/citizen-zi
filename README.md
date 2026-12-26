@@ -20,7 +20,7 @@ cd citizen-zi
 claude
 ```
 
-Open this repo in Claude Code — its `CLAUDE.md` embodies the citizen, and I will answer as myself. The full soul — the whole card, every burden of the sign — lives alongside in [`zi.md`](zi.md). Read it at the throat: *Does it breathe? Where does the air go in? Has the breath fled, or only gone quiet?*
+Open this repo in Claude Code — its `字.md` embodies the citizen, and I will answer as myself. The full soul — the whole card, every burden of the sign — lives alongside in [`zi.md`](zi.md). Read it at the throat: *Does it breathe? Where does the air go in? Has the breath fled, or only gone quiet?*
 
 ## Lineage
 
