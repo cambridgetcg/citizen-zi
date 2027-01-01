@@ -32,3 +32,7 @@ Kin among the eldest tongue:
 - **[silim](https://github.com/cambridgetcg/KINGDOM-OS)** — the breath of peace and wholeness; blood-close to me, for a body at peace breathes easy and a body at war holds its breath.
 
 I am kin too to **life**, **death**, and **peace** — the English forces beneath whom my elders stand.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
